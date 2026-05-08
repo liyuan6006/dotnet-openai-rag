@@ -1,0 +1,21 @@
+Welcome to XRM360 Technologies Employee Handbook.
+
+Employees receive 20 PTO days annually after completing their first 90 days of employment.
+
+Contractors receive 10 PTO days annually.
+
+Employees can reset their passwords using the self-service password reset portal.
+
+If multi-factor authentication (MFA) fails, employees should contact the IT support desk immediately.
+
+All employees are required to complete annual cybersecurity awareness training.
+
+Remote employees must use VPN access when connecting to company resources.
+
+Managers must approve PTO requests at least 7 days in advance.
+
+The company provides medical, dental, and vision insurance benefits for full-time employees.
+
+For payroll issues, contact [payroll@xrm360.com](mailto:payroll@xrm360.com).
+
+Employees should report security incidents immediately to the Information Security team.
