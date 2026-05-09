@@ -12,6 +12,7 @@ builder.Services.AddScoped<DocumentService>();
 builder.Services.AddScoped<OpenAIChatService>();
 builder.Services.AddScoped<ChunkingService>();
 builder.Services.AddScoped<PipelineService>();
+builder.Services.AddScoped<LangChainChunkingService>();
 
 
 builder.Services.AddScoped<DocumentService_old>();
@@ -70,6 +71,7 @@ app.MapGet("/ask", async (
     DocumentService documentService,
     OpenAIChatService chatService) =>
 {
+    
     var context =
         await documentService.SearchChunks(question);
 

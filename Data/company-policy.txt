@@ -1,0 +1,13 @@
+XRM360 Technologies Employee Security and Benefits Policy
+
+All employees are required to complete annual cybersecurity awareness training. Employees must not share passwords with coworkers or external parties. Multi-factor authentication (MFA) is required for all remote access systems.
+
+Employees experiencing MFA issues should contact the IT support desk immediately. Password resets can be completed using the self-service password portal. VPN access is required for all remote employees accessing internal company resources.
+
+Full-time employees receive medical, dental, and vision insurance benefits after completing 90 days of employment. Employees also receive 20 PTO days annually. Contractors receive 10 PTO days annually and are not eligible for company healthcare benefits.
+
+Managers must approve PTO requests at least 7 days before the requested leave date. Emergency PTO requests require director-level approval.
+
+Employees should immediately report phishing emails, suspicious login attempts, or security incidents to the Information Security department. Failure to follow cybersecurity policies may result in disciplinary action.
+
+Payroll questions should be directed to [payroll@xrm360.com](mailto:payroll@xrm360.com). Benefits questions should be directed to [hr@xrm360.com](mailto:hr@xrm360.com).

@@ -2,11 +2,13 @@
 {
     public class PipelineService
     {
-        private readonly ChunkingService _chunkingService;
+        //private readonly ChunkingService _chunkingService;
+        private readonly LangChainChunkingService _chunkingService;
         private readonly DocumentService _documentService;
 
         public PipelineService(
-            ChunkingService chunkingService,
+            //ChunkingService chunkingService,
+            LangChainChunkingService chunkingService,
             DocumentService documentService)
         {
             _chunkingService = chunkingService;
@@ -29,6 +31,8 @@
                     chunk);
 
                 index++;
+                Console.WriteLine("==== CHUNK ====");
+                Console.WriteLine(chunk);
             }
         }
     }
